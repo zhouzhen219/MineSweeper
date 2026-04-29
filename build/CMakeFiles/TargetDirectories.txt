@@ -1,0 +1,10 @@
+D:/a_computer/game/MineSweeper/build/CMakeFiles/main.dir
+D:/a_computer/game/MineSweeper/build/CMakeFiles/package.dir
+D:/a_computer/game/MineSweeper/build/CMakeFiles/package_source.dir
+D:/a_computer/game/MineSweeper/build/CMakeFiles/test.dir
+D:/a_computer/game/MineSweeper/build/CMakeFiles/edit_cache.dir
+D:/a_computer/game/MineSweeper/build/CMakeFiles/rebuild_cache.dir
+D:/a_computer/game/MineSweeper/build/CMakeFiles/list_install_components.dir
+D:/a_computer/game/MineSweeper/build/CMakeFiles/install.dir
+D:/a_computer/game/MineSweeper/build/CMakeFiles/install/local.dir
+D:/a_computer/game/MineSweeper/build/CMakeFiles/install/strip.dir
